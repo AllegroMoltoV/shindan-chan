@@ -140,7 +140,7 @@ cp -R release/RelWithDebInfo/shindan-chan.plugin "$HOME/Library/Application Supp
 
 ### Ubuntu 26.04 x86_64
 
-この手順では、ビルドに必要なパッケージと公式の OBS Studio 33.0.1 をシステムへ導入します。
+この手順では、ビルドに必要なパッケージと公式の OBS Studio 33.0.3 をシステムへ導入します。
 
 ```sh
 sudo apt-get update
