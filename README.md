@@ -2,7 +2,7 @@
 
 OBS Studio の配信設定を、YouTube Live と Twitch の推奨値と比べて診断するドックのプラグインです。OBS の中で動いている設定を直接読み、結果を緑・黄・赤のランプと話し言葉のコメントで示します。設定を変えたあとも、OBS を離れずに診断をやり直せます。
 
-[配信プラグイン倉庫くん](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/shindan-chan) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/shindan-chan?lang=en).
+[配信プラグイン倉庫くん](https://soko-kun.a11v.dev/plugins/allegromoltov/shindan-chan) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.a11v.dev/plugins/allegromoltov/shindan-chan?lang=en).
 
 Windows 向けのデスクトップアプリ「[OBS診断ちゃん](https://github.com/AllegroMoltoV/obs-shindan-chan)」の診断を、OBS のドックへ移したものです。アプリのネットワークの診断は、このプラグインに含みません。
 
