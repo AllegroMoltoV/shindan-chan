@@ -1,5 +1,7 @@
 # 診断ちゃん / Shindan-chan
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/shindan-chan)
+
 OBS Studio の配信設定を、YouTube Live と Twitch の推奨値と比べて診断するドックのプラグインです。OBS の中で動いている設定を直接読み、結果を緑・黄・赤のランプと話し言葉のコメントで示します。設定を変えたあとも、OBS を離れずに診断をやり直せます。
 
 [配信プラグイン倉庫くん](https://soko-kun.a11v.dev/plugins/allegromoltov/shindan-chan) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.a11v.dev/plugins/allegromoltov/shindan-chan?lang=en).
@@ -186,3 +188,15 @@ AllegroMoltoV - [https://www.allegromoltov.jp](https://www.allegromoltov.jp)
 ### v1.0.0
 
 最初の版です。
+
+## 配布ファイルの確認
+
+ダウンロードしたファイルのSHA-256を計算し、GitHub Releasesの同じ版、同じファイル名に表示される値と照合してください。値が一致したファイルだけを使います。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/shindan-chan).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.

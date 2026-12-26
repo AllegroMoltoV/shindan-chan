@@ -1,1 +1,9 @@
-{"name": "診断ちゃん / Shindan-chan", "os": ["windows"]}
+{
+  "name": "診断ちゃん / Shindan-chan",
+  "os": [
+    "windows"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}
